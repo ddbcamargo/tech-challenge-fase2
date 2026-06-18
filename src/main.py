@@ -1,4 +1,5 @@
 import argparse
+from dotenv import load_dotenv
 
 
 def run_ml() -> None:
@@ -30,6 +31,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def main() -> None:
+    load_dotenv()
     args = parse_args()
 
     if args.mode == "ml":

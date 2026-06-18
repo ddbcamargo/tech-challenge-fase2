@@ -120,7 +120,15 @@ Response:
   "prediction": 1,
   "label": "maligno",
   "probability": 0.93,
-  "model": "random_forest"
+  "model": "random_forest",
+  "interpretation": {
+    "summary": "...",
+    "main_factors": ["..."],
+    "clinical_insights": ["..."],
+    "confidence_analysis": "...",
+    "limitations": ["..."],
+    "clinical_observation": "..."
+  }
 }
 ```
 
